@@ -39,15 +39,9 @@
     function toggleStatus(slug) {
         activeStatus = activeStatus === slug ? '' : slug;
     }
-    function init() {
-        // console.log('CHART INIT!')
-    }
     function addCommasToNumber(number) {
         return number.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
     }
-
-    // LIGHTS! CAMERA! ACTION!
-    onMount(init);
 </script>
 
 <div class="chart-container" bind:clientWidth={width}>
