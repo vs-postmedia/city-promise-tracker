@@ -60,13 +60,13 @@
 </header> -->
 
 <main>
-    <Select items={menuItems}
+    <!-- <Select items={menuItems}
         bind:value
         change={updateData}
         placeholder="Pick a city..."
 		showChevron="true"
 		listOpen={false}
-    />
+    /> -->
 
     <Chart 
         data={chartData}
