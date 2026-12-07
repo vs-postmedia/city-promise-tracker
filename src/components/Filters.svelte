@@ -14,7 +14,7 @@
     {#each categories as category}
         <button
             type="button"
-            class:off={active && active !== category.toLowerCase()}
+            class:off={active === category.toLowerCase()}
             aria-pressed={active === category.toLowerCase()}
             onclick={() => toggle(category)}
         >{category}</button>
@@ -29,17 +29,17 @@
         margin: 1rem 0;
     }
     button {
-        background: var(--grey03);
+        background: transparent;
         border: 2px solid var(--grey03);
         border-radius: 20px;
-        color: #fff;
+        color: var(--grey03);
         cursor: pointer;
         font-family: 'BentonSansCond-Regular', sans-serif;
         font-size: .75rem;
         padding: 3px 12px;
     }
     button.off {
-        background: transparent;
-        color: var(--grey03);
+        background: var(--grey03);
+        color: #FFF;
     }
 </style>

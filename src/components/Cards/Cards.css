@@ -95,11 +95,11 @@
 
  /* card border/header colours */
     .card.no-action {
-        --status-color: var(--blue05);
-        border: 3px solid var(--blue05);
+        --status-color: var(--grey03);
+        border: 3px solid var(--grey03);
     }
     .card.no-action > header {
-        background-color: var(--blue05);
+        background-color: var(--grey03);
     }
     .card.complete {
         --status-color: var(--green03);

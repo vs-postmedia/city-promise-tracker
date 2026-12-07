@@ -26,10 +26,14 @@
         transition: width 0.4s ease;
     }
     .pct {
+        color: #fff;
         font-family: 'BentonSansCond-Bold', sans-serif;
-        font-size: 1rem;
+        font-size: 1.75rem;
         overflow: hidden;
         padding-right: 8px;
+    }
+    .no-progress .pct {
+        color: var(--black);
     }
     .legend {
         display: flex;
@@ -57,7 +61,7 @@
     .chart-container .in-progress { background: var(--blue02); }
     .chart-container .complete { background: var(--green03); }
     .chart-container .broken { background: var(--red03); color: #fff; }
-    .chart-container .no-action { background: var(--blue05); }
+    .chart-container .no-action { background: var(--grey03); }
     .legend-btn {
         align-items: center;
         background: none;
