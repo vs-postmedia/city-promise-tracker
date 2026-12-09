@@ -76,7 +76,7 @@
                                 <button type="button" onclick={(e) => openLink(e, entry.url_latest)}>Read our coverage</button>
                             {/if}
                             {#if entry.url_all}
-                                <button type="button" onclick={(e) => openLink(e, entry.url_all)}>Red city reports</button>
+                                <button type="button" onclick={(e) => openLink(e, entry.url_all)}>Read city reports</button>
                             {/if}
                         </div>
                     </div>
